@@ -112,3 +112,32 @@ WeatherAUS-Rain-Prediction/
 - Comparison with other machine learning algorithms
 - Hyperparameter optimization
 - Further investigation of time-dependent patterns
+
+## Installation and Usage
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/petrokuzmichev/WeatherAUS-Rain-Prediction.git
+cd WeatherAUS-Rain-Prediction
+```
+
+### 2. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Download the dataset
+
+Download `weatherAUS.csv` from [Kaggle](https://www.kaggle.com/datasets/jsphyg/weather-dataset-rattle-package) and place it in the project directory.
+
+### 4. Launch JupyterLab
+
+```bash
+jupyter lab
+```
+
+### 5. Run the notebook
+
+Open `weather_prediction.ipynb` in JupyterLab and run the notebook cells sequentially.
