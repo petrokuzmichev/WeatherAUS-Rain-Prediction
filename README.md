@@ -51,6 +51,26 @@ Six Logistic Regression configurations were investigated:
 
 **Note:** Model 3's threshold was optimized using the test set, so its result is not an unbiased estimate of generalization performance. Model 6 uses temporal cross-validation for threshold selection and provides a more methodologically sound comparison.
 
+## Visualizations
+
+### 1. Confusion Matrix — Model 6
+
+The confusion matrix shows the classification results of the sixth model using the optimized threshold.
+
+![Confusion Matrix](images/confusion_matrix.png)
+
+### 2. F1-score Comparison
+
+Comparison of F1-scores across all six Logistic Regression models.
+
+![Model Comparison](images/model_comparison.png)
+
+### 3. Precision and Recall vs Threshold
+
+The relationship between precision, recall, and the classification threshold.
+
+![Precision and Recall vs Threshold](images/precision_recall_threshold.png)
+
 ## Key Findings
 
 - Class balancing increases recall but reduces precision.
