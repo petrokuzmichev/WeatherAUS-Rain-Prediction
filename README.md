@@ -8,9 +8,15 @@ The main objective is to investigate how different data preprocessing techniques
 
 ## Dataset
 
-The project uses the WeatherAUS dataset, which contains historical weather observations from different locations in Australia.
+The project uses the **Rain in Australia (WeatherAUS)** dataset, containing historical daily weather observations from multiple locations across Australia.
+
+The dataset is available on Kaggle:
+
+[Rain in Australia — Kaggle](https://www.kaggle.com/datasets/jsphyg/weather-dataset-rattle-package)
 
 **Target variable:** `RainTomorrow` — whether it will rain the next day.
+
+The dataset file (`weatherAUS.csv`) is not included in this repository. Download it from Kaggle and place it in the project directory before running the notebook.
 
 ## Methods
 
